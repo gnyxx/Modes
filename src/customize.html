@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:;" />
+  <title>Customize Modes</title>
+  <link rel="stylesheet" href="customize.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="panel-header">
+      <h1>Customize Modes</h1>
+    </header>
+    <div id="modes-editor" class="modes-editor"></div>
+    <div class="panel-actions">
+      <div class="db-path-info" id="db-path-info"></div>
+      <div class="panel-buttons">
+        <button id="delete-data-btn" class="danger-btn" title="Delete all usage data">Delete usage data</button>
+        <button id="save-customize" class="primary-btn">Save</button>
+      </div>
+    </div>
+  </div>
+  <script src="customize.js"></script>
+</body>
+</html>

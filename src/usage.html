@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:;" />
+  <title>Usage Analytics</title>
+  <link rel="stylesheet" href="usage.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <h1>Usage Analytics</h1>
+    </header>
+
+    <section class="stats-section">
+      <h2 class="section-title">Overview</h2>
+      <div class="stats-row" id="stats-row"></div>
+    </section>
+
+    <section class="charts-section">
+      <h2 class="section-title">Charts</h2>
+      <div class="charts-grid">
+        <article class="chart-card">
+          <h3>Time per mode</h3>
+          <div class="chart-wrap"><img id="bar" alt="Bar chart" /></div>
+        </article>
+        <article class="chart-card">
+          <h3>Mode distribution</h3>
+          <div class="chart-wrap"><img id="pie" alt="Pie chart" /></div>
+        </article>
+        <article class="chart-card">
+          <h3>Daily usage (last 14 days)</h3>
+          <div class="chart-wrap"><img id="trend" alt="Trend chart" /></div>
+        </article>
+        <article class="chart-card">
+          <h3>Usage by day of week</h3>
+          <div class="chart-wrap"><img id="weekday" alt="Weekday chart" /></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="insights-section">
+      <h2 class="section-title">AI insights</h2>
+      <div class="insights-grid" id="insights"></div>
+    </section>
+  </div>
+
+  <script src="usage.js"></script>
+</body>
+</html>
